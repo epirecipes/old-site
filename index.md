@@ -7,7 +7,9 @@ bigimg:
 
 ## Introduction
 
-[Take me to the cookbook!](http://epirecip.es/epicookbook/)
+> This is the archived 2018 epirecipes website. Visit the [current epirecipes portal](https://epirecip.es/).
+
+[Take me to the cookbook!](https://epirecip.es/epicookbook/)
 
 This is an initiative to implement as many different epidemiological models as possible in a variety of computer languages.
 
@@ -17,17 +19,17 @@ Why? Reasons include:
 - There are many tips and tricks involved in epidemiological modeling in practice
 - It lowers the barrier for new researchers to enter the field
 
-More on the rationale can be found [here](http://epirecip.es/rationale/).
+More on the rationale can be found [here](/old-site/rationale/).
 
 ## The Epirecipes workshop: The Alan Turing Institute, October 1-3 2018
 
 This is a three day meeting to bring together researchers to implement as many different epidemiological models as possible. The meeting will be held at [The Alan Turing Institute](https:/www.turing.ac.uk/), beginning Monday 1st October 2018 with registration at 09:30-10:00, and finish on Wednesday 3rd October 2018 at 17.00.
 
-Further details on registration can be found [here](http://epirecip.es/registration/).
+Further details on registration can be found [here](/old-site/registration/).
 
 ## Sponsors
 
-We would like to thank our sponsors for their support; more information can be found [here](http://epirecip.es/sponsors).
+We would like to thank our sponsors for their support; more information can be found [here](/old-site/sponsors/).
 
 <a href="https://www.turing.ac.uk"><img src="img/ati.jpeg" alt="The Alan Turing Institute" height="96">
 <br>
